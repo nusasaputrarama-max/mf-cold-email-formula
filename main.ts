@@ -19,7 +19,7 @@ Worth a look? Reply "send" (1 word works) and I'll share a 3-bullet teardown for
 [Your name], [Title] @ [Product]
 P.S. [Proof: customer + number — or delete.]
 
-FOLLOW-UP (3 days later, same thread):
+FOLLOW-UP (day 3, same thread):
 [First name], floating this up — send the 3 bullets, or is [pain] handled another way? Either answer helps. Timing off? Name a month; I'll check back then, not before.`;
 
 // Gate guard: the sealed scorer accepts 1-1000 characters of UTF-8 text,
