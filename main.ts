@@ -14,7 +14,7 @@ Hi [First name] — saw [their launch/post/hiring push] and noticed [detail only
 
 We help [similar companies] [outcome] without [usual tradeoff]: [Product] [does the concrete thing] in [time], so [team] gets [measurable result] instead of [manual workaround].
 
-Worth a look? Reply "send" and I'll share a 3-bullet teardown for [Company] — no deck, no 30-min call. Not a fit? Reply "pass" and I'll close the loop.
+Worth a look? Reply "send" (1 word works) and I'll share a 3-bullet teardown for [Company] — no deck, no 30-min call. Not a fit? Reply "pass" and I'll close the loop.
 
 [Your name], [Title] @ [Product]
 P.S. [Proof: customer + number — or delete.]
